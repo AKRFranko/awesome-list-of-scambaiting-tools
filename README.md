@@ -5,6 +5,7 @@ Awesome List of Scambaiting Tools
 
 - [credicardvalidator.org](https://www.creditcardvalidator.org/generator)  You can use this tool to generate random credit card numbers that use valid IINs based on the card scheme chosen, and pass Luhn algorithm verification. You can also generate CVCs and expiration dates if needed. These card numbers are useful for testing payment verification systems, etc.
 - [Mynoise.net](https://mynoise.net/) myNoise creates beautiful noises to mask the noises you don’t want to hear : your chatty colleagues, tinnitus, or even your inner voice when you can't shut it down! The concept is simple, works extremely well, and does not require expensive noise-cancelling headphones. (note: infinite soundscapes like cars and factories also included!)
+- [xcelcor.com/tools/scam-number-lookup](https://xcelcor.com/tools/scam-number-lookup)  Free FTC-backed check of whether a phone number has been reported as unwanted/scam (last 90 days: report counts, complaint topics, states, robocall share) before calling back. No account required.
 
 # Setup
 
